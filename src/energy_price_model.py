@@ -1,6 +1,7 @@
 # Day-Ahead Energy Price Forecasting & Scenario Analysis
 # Dataset: https://www.kaggle.com/datasets/nicholasjhana/energy-consumption-generation-prices-and-weather
 # Download energy_dataset.csv and place it in the data/ folder before running.
+#Energy Transition 
 
 # Import basic packages
 import pandas as pd
